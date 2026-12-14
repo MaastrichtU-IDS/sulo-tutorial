@@ -10,7 +10,7 @@ SULO (Simplified Upper Level Ontology) provides a lightweight set of categories 
 
 ### Pizza — FAIR Ontology Engineering with SULO
 
-A complete, end-to-end ontology engineering tutorial using the pizza domain. Students build a single OWL ontology incrementally across seven notebooks, guided by SULO design patterns, validated with automated reasoning at each step, and published following FAIR principles.
+A complete, end-to-end ontology engineering tutorial using the pizza domain. Students build a single OWL ontology incrementally across eight notebooks, guided by SULO design patterns, validated with automated reasoning at each step, and published following FAIR principles.
 
 **Topics covered:** spatial composition, qualities and quantities, processes and roles, information entities, time, spatial containment, ontology metadata and FOOPS! FAIRness assessment.
 

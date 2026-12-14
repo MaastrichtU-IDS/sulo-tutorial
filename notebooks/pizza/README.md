@@ -1,6 +1,6 @@
 # SULO Pizza Tutorial
 
-A hands-on, end-to-end introduction to principled OWL ontology engineering using the **pizza domain** as a running example. You will build a single pizza ontology incrementally across seven notebooks, adding richer structure and semantics at each step. By the end you will have a FAIR-ready, reasoner-validated OWL ontology covering spatial composition, qualities, quantities, processes, information entities, time, and spatial containment.
+A hands-on, end-to-end introduction to principled OWL ontology engineering using the **pizza domain** as a running example. You will build a single pizza ontology incrementally across eight notebooks, adding richer structure and semantics at each step. By the end you will have a FAIR-ready, reasoner-validated OWL ontology covering spatial composition, qualities, quantities, processes, information entities, time, and spatial containment.
 
 The notebooks build on the foundation established by the classic Manchester Pizza Tutorial and extend it significantly, using [SULO](https://w3id.org/sulo) (Simplified Upper Level Ontology) to motivate every design decision.
 
@@ -164,6 +164,12 @@ Spiciness is modelled as a `Quality`. The Scoville Heat Unit is introduced as a 
 
 ---
 
+### [02b — Qualities & Quantities with the Units Ontology (optional variant)](02b-SULO-tutorial-qualities-quantities-uo.ipynb)
+
+An earlier, alternative version of notebook 02. It covers the same spiciness qualities and `SpicyPizza` defined class, but imports the OBO [Units Ontology](http://purl.obolibrary.org/obo/uo.owl) instead of defining the unit locally. *Draft:* it reads `pizza.owl` and writes `pizza-02.owl` in the working directory rather than in `dist/`.
+
+---
+
 ### [03 — Processes, Roles & Temporal Ordering](03-SULO-tutorial-processes.ipynb)
 
 **You will learn:** How to represent processes with typed participants, how to distinguish identity-preserving from identity-destroying change, and how to assert sequential ordering of processes.
@@ -201,7 +207,17 @@ A `PizzaOven`, `PizzaDeliveryBox`, and `CustomerTable` are introduced. You will 
 
 ---
 
-### [07 — SPARQL Queries](07-SULO-tutorial-sparql.ipynb)
+### [07 — Deployment & FAIRness](07-SULO-tutorial-deployment.ipynb)
+
+**You will learn:** How to add ontology-level metadata required by the FAIR principles, how to version an ontology, how to export it in multiple serialisations, and how to interpret a FOOPS! FAIRness assessment report.
+
+The complete pizza ontology receives `owl:versionIRI`, `owl:versionInfo`, Dublin Core annotations (`dc:title`, `dc:description`, `dc:creator`, `dc:license`, `dc:created`), and `rdfs:label` coverage across all classes. The ontology is exported to RDF/XML and Turtle (with rdflib post-processing to ensure OWL 2 DL compliance). A live FOOPS! assessment is run via the API using a public ontology URI; participants can also upload their file directly at [foops.linkeddata.es](https://foops.linkeddata.es/FAIR_validator.html#).
+
+---
+
+### [07b — SPARQL Queries (optional alternative to 07)](07b-SULO-tutorial-sparql.ipynb)
+
+Reads `dist/pizza-06.owl` and writes `dist/pizza-07.owl`, like notebook 07, so run one or the other.
 
 **You will learn:** How to query the asserted RDF graph using SPARQL 1.1 via owlready2, use property path expressions (`rdf:type/rdfs:subClassOf*`) to traverse the class hierarchy at query time, count distinct individuals with `COUNT(DISTINCT ...)`, and query `owl:sameAs` links across systems.
 
@@ -209,11 +225,11 @@ Role-based spatial queries from notebook 06 are revisited. `AllDifferent` is dec
 
 ---
 
-### [08 — Deployment & FAIRness](08-SULO-tutorial-deployment.ipynb)
+### [08 — Publishing the Process Roles Ontology (PRO)](08-SULO-tutorial-publishing-pro.ipynb)
 
-**You will learn:** How to add ontology-level metadata required by the FAIR principles, how to version an ontology, how to export it in multiple serialisations, and how to interpret a FOOPS! FAIRness assessment report.
+**You will learn:** Why a mid-level ontology in the imports chain needs the same FAIR treatment as the domain ontology, how to add `owl:imports` for external class IRIs, how to apply the OntoStart metadata vocabulary and term definitions, and how to validate against the OWL 2 DL profile with ROBOT.
 
-The complete pizza ontology receives `owl:versionIRI`, `owl:versionInfo`, Dublin Core annotations (`dc:title`, `dc:description`, `dc:creator`, `dc:license`, `dc:created`), and `rdfs:label` coverage across all classes. The ontology is exported to RDF/XML and Turtle (with rdflib post-processing to ensure OWL 2 DL compliance). A live FOOPS! assessment is run via the API using a public ontology URI; participants can also upload their file directly at [foops.linkeddata.es](https://foops.linkeddata.es/FAIR_validator.html#).
+PRO defines reusable subclasses of `sulo:Role` and `sulo:Process` used by the pizza ontology. It is given a SULO import, a version IRI, metadata and definitions, then published at `https://w3id.org/ontostart/pro-{your-name}/`.
 
 ---
 
