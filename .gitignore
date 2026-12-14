@@ -6,3 +6,5 @@ __pycache__
 .claude
 dist/
 catalog-v001.xml
+.vscode/
+reference_work/
