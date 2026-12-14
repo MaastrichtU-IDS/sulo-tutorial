@@ -166,7 +166,7 @@ Spiciness is modelled as a `Quality`. The Scoville Heat Unit is introduced as a 
 
 ### [02b — Qualities & Quantities with the Units Ontology (optional variant)](02b-SULO-tutorial-qualities-quantities-uo.ipynb)
 
-An earlier, alternative version of notebook 02. It covers the same spiciness qualities and `SpicyPizza` defined class, but imports the OBO [Units Ontology](http://purl.obolibrary.org/obo/uo.owl) instead of defining the unit locally. *Draft:* it reads `pizza.owl` and writes `pizza-02.owl` in the working directory rather than in `dist/`.
+An earlier, alternative version of notebook 02. It covers the same spiciness qualities and `SpicyPizza` defined class, but imports the OBO [Units Ontology](http://purl.obolibrary.org/obo/uo.owl) instead of defining the unit locally. Like 02, it reads `dist/pizza-01.owl` and writes `dist/pizza-02.owl`, so run one or the other. The MIREOT step needs your own [BioPortal API key](https://bioportal.bioontology.org/account).
 
 ---
 
